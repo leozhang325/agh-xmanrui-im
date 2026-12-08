@@ -1,0 +1,35 @@
+{
+  "name": "@leozhang325/xmanrui-im",
+  "version": "5.11.0",
+  "description": "把微信、飞书、企微、钉钉、QQ、Telegram、WhatsApp、Slack、Discord、Matrix 接入 Agnes Harness。",
+  "author": "xmanrui (https://github.com/xmanrui)",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "name": "@xmanrui/agh-im",
+        "title": "IM 接入",
+        "author": "xmanrui (https://github.com/xmanrui)",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
